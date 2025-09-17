@@ -1,0 +1,870 @@
+
+<!DOCTYPE HTML>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<!--==================== CSS ====================-->
+	<link rel="stylesheet" type="text/css" href="https://ifri-uac.bj/assets/css/style2.css">
+
+	<title>IFRI</title>
+
+	<meta name="description" content="Le site officiel de L'Institut de Formation et de Recherche en Informatique de L'UAC">
+   
+    <meta name="keywords" content="IFRI, UAC, Informatique, Bénin, Recherche, Institut, Ecole, Ingenierie, Université, Sécurité Informatique, Génie Logiciel, Internet et Multimédia, Système d'Information et rédeaux Informatiques, Ordinateur, Programmation, LRSIA, WICSI, IFRI ALUMNI">
+    <meta name="author" content="Institut de Formation et de Recherche en Informatique" >
+    <meta name="robots" content="noodp"/>
+    <link rel="canonical" href="http://www.ifri-uac.bj" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Institut de Formation et de Recherche en Informatique - Université d'Abomey-Calavi" />
+    <meta property="og:description" content="Le site officiel de L'Institut de Formation et de Recherche en Informatique de L'UAC " />
+    <meta property="og:url" content="http://ifri-uac.bj" />
+    <meta property="og:site_name" content="Institut de Formation et de Recherche en Informatique - Université d'Abomey-Calavi" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:description" content="Le site officiel de L'Institut de Formation et de Recherche en Informatique de L'UAC " />
+    <meta name="twitter:title" content="Institut de Formation et de Recherche en Informatique - Université d'Abomey-Calavi" />
+
+	<!--================= SITE ICON ===============-->
+	<link rel="icon" type="image/x-icon" href="https://ifri-uac.bj/assets/img/logoifri.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!--==================== UNICONS ====================-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">        
+        
+    <!--==================== SWIPER CSS ====================-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />   
+	
+	<!--================= CSS BOOTSTRAP ===============-->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+	<!--==================== ALPINEJS ====================-->
+	<script defer src="https://ifri-uac.bj/assets/js/alpine-data.js"></script>
+ 
+	<!--==================== ALPINEJS ====================-->
+	<script defer src="https://unpkg.com/alpinejs@3.10.3/dist/cdn.min.js"></script>
+
+</head>
+<style type="text/css">
+	.dropdown-content {
+	  display: none;
+	  position: absolute;
+	  background-color: #f1f1f1;
+	  margin-top: 5px;
+	  text-align: left;
+	  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+	  z-index: 1;
+	}
+	.dropdown:hover .dropdown-content {display: block;}
+</style>
+<body class="col-xl-9 col-lg-10 mx-auto">
+		
+
+		<div class="rounded top pt-3 d-md-none d-block">
+			<div class="mx-auto text-white" style="padding: 0px 20px">
+				<div class="row">
+					<div class="col-12 col-md-9 mt-1">
+						<p class="start_here text-white">Débutez votre carrière dans un domaine prometteur dès maintenant !</p>
+					</div>
+					<div class="col-12 d-none d-md-block text-center col-md-3">
+					<!-- <div class="gtranslate_wrapper"></div>
+<script>window.gtranslateSettings = {"default_language":"fr","languages":["fr","en"],"wrapper_selector":".gtranslate_wrapper"}</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/flags.js" defer></script> -->
+						<!-- <button class="btn text-white float-end"><b onclick="document.location.href='https://ifri-uac.bj/contact/'; return false;" >CONTACTEZ-NOUS</b></button> -->
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="container-fluid sticky-top d-md-none d-block" x-data="{
+			visible: false,
+		}">
+			<div class="row">
+				<div class="col-11 mx-auto p-2 pt-4 banner_mobile1" :class="visible ? 'shadow' : 'shadow-sm'">
+					<div class="hstack">
+						<div>
+							<a class="navbar-brand" href="https://ifri-uac.bj/home/"><img src="https://ifri-uac.bj/assets/img/logoifri.png" id="ifri-logo-mobile"></a>
+						</div>
+						<div class="ms-auto ">
+							<h6 class="text-center banner_ifri" style="color: black;">INSTITUT DE FORMATION ET DE RECHERCHE EN INFORMATIQUE (IFRI)</h6>
+							<p class="text-center" style="font-style: italic; font-size: 12px;">Nous bâtissons l'excellence</p>
+						</div>
+						<div class="ms-auto">
+							<i class="uil uil-bars nav_icon" x-show="!visible" @click="visible = !visible" type="button"></i>
+							<i class="uil uil-times nav_icon" x-show="visible" x-cloak  @click="visible = !visible" type="button"></i>
+						</div>
+					</div>
+					<div class="vstack mx-auto col-10" x-cloak x-transition.duration.500ms x-show="visible">
+						
+						<div class="row nav_mobile_item">
+							<a href="https://ifri-uac.bj/home/" class="nav_mobile_link">Accueil</a>
+						</div>
+
+						<div class="row nav_mobile_item" x-data="{showMenu: false}">
+							<h6 class="nav_mobile_link" @click="showMenu = !showMenu">Gouvernance 
+								<i class="uil uil-angle-right-b float-end" x-show="!showMenu"></i>
+								<i class="uil uil-arrow-down float-end" x-show="showMenu" x-cloak></i>
+							</h6>
+							<ul class="ps-4" x-show="showMenu" x-cloak>
+								<li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/word-from-director/">Mot du directeur</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/history/">Historique</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/administration/">Administration</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/distinction/">Distinction</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/community-service/">Service à la communauté</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/acte_academiques/">Actes académiques</a></li>
+							</ul>
+						</div>
+
+						<div class="row nav_mobile_item" x-data="{showMenu: false}">
+							<h6 class="nav_mobile_link" @click="showMenu = !showMenu"> Formation 
+								<i class="uil uil-angle-right-b float-end" x-show="!showMenu"></i>
+								<i class="uil uil-arrow-down float-end" x-show="showMenu" x-cloak></i>
+							</h6>
+							<ul class="ps-4" x-show="showMenu" x-cloak>
+							<li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/admission/">Admission</a></li>
+							<li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/pedagogy/">Pédagogie</a></li>
+								<li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/f_licence/">Licence</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/f_master/">Master</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/formations/formation-continue/">Formation continue</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/f_doctorat/">Doctorat</a></li>
+							</ul>
+						</div>
+
+						<div class="row nav_mobile_item" x-data="{showMenu: false}">
+							<h6 class="nav_mobile_link" @click="showMenu = !showMenu"> Recherche 
+								<i class="uil uil-angle-right-b float-end" x-show="!showMenu"></i>
+								<i class="uil uil-arrow-down float-end" x-show="showMenu" x-cloak></i>
+							</h6>
+							<ul class="ps-4" x-show="showMenu" x-cloak>
+								<li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/memories/">Mémoire</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/students-works/">Travaux des étudiants</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/formations/formation-continue/">Formation continue</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://lrsia.ifri-uac.bj/" target="_blank">Unité de recherche <i class="uil uil-external-link-alt"></i></a></li>
+							</ul>
+						</div>
+
+						<div class="row nav_mobile_item" x-data="{showMenu: false}">
+							<h6 class="nav_mobile_link" @click="showMenu = !showMenu">Vie estudiantine 
+								<i class="uil uil-angle-right-b float-end" x-show="!showMenu"></i>
+								<i class="uil uil-arrow-down float-end" x-show="showMenu" x-cloak></i>
+							</h6>
+							<ul class="ps-4" x-show="showMenu" x-cloak>
+								<li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/stage-alternance/">Stage et alternance</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/cultural-activities/">Activités culturelles</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/wicsi/">WICSI</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/alumni/">Alumni</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/gallery/">Galerie</a></li>
+							</ul>
+						</div>
+
+						<div class="row nav_mobile_item">
+							<a href="https://ifri-uac.bj/cooperation/" class="nav_mobile_link">Coopération </a>
+						</div>
+
+						<div class="row nav_mobile_item" x-data="{showMenu: false}">
+							<h6 class="nav_mobile_link" @click="showMenu = !showMenu">Actualités 
+								<i class="uil uil-angle-right-b float-end" x-show="!showMenu"></i>
+								<i class="uil uil-arrow-down float-end" x-show="showMenu" x-cloak></i>
+							</h6>
+							<ul class="ps-4" x-show="showMenu" x-cloak>
+								<li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/activities/">Activités</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/events/">Evènements</a></li>
+							    <li class="nav_mobile_dropdown_item"><a class="nav_mobile_dropdown_link" href="https://ifri-uac.bj/infonotes/">Notes d'informations</a></li>
+							</ul>
+						</div>
+
+						<div class="row nav_mobile_item">
+							<a href="https://ifri-uac.bj/contact/" class="nav_mobile_link">Contact </a>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+
+	
+
+
+		<div class="bg-white col-xl-9 col-lg-10 mx-auto d-none d-md-block" id="okkkkkkkk">
+
+			<div class="rounded top pt-3" id="top_pc">
+				<div class="mx-auto text-white" style="padding: 0px 20px">
+					<div class="row">
+						<div class="col-12 col-md-9 mt-1">
+							<p class="start_here text-white">Débutez votre carrière dans un domaine prometteur dès maintenant !</p>
+						</div>
+						<div class="col-12 d-none d-md-block text-center col-md-3">
+<div style="margin-left:180px;" class="gtranslate_wrapper"></div>
+<script>window.gtranslateSettings = {"default_language":"fr","languages":["fr","en"],"wrapper_selector":".gtranslate_wrapper","flag_size":48,"flag_style":"3d"}</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/flags.js" defer></script>
+							<!-- <button class="btn text-white float-end"><b onclick="document.location.href='https://ifri-uac.bj/contact/'; return false;" >CONTACTEZ-NOUS</b></button> -->
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="hstack mb-4 rounded mt-2 banner">
+				<div class="hstack">
+				  	<a href="https://ifri-uac.bj/"><img src="https://ifri-uac.bj/assets/img/logoifri.png" class="logo1"></a>
+					<div class="mx-2">
+						<h6 class="banner_ifri">INSTITUT DE FORMATION ET DE RECHERCHE EN INFORMATIQUE</h6>
+						<p class="text-center" style="font-style: italic; font-size: 14px;">Nous bâtissons l'excellence</p>
+					</div>
+				</div>
+				<div class="ms-auto">
+				  	<div class="vstack banner_ministere">
+				  		<b>UNIVERSITE D'ABOMEY-CALAVI</b>
+				  		<div class="banner_drapeau">
+				  			<div class="hstack" style="height: 8px">
+				  				<div class="col" style="background-color: #5A9F69; height: 8px"></div>
+					  			<div class="col" style="background-color: #DED843; height: 8px"></div>
+					  			<div class="col" style="background-color: #BC6469; height: 8px"></div>
+				  			</div>
+				  		</div>
+				  		<span class="banner_ministere_bottom">
+				  			MNISTERE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE
+				  		</span>
+				  	</div>
+				</div>
+				<div class="ms-4">
+					<a href="https://www.uac.bj" target="_blank"><img src="https://ifri-uac.bj/assets/img/logouac.png"  class="logo"></a>
+				</div>
+			</div>
+
+
+			<div class="col-12 mx-auto menu">
+				<div class="menu_banner row mx-auto">
+					<div class="hstack text-center menu_banner_padding">
+						
+						<div >
+							<a href="https://ifri-uac.bj/home/"><i class="uil uil-estate"></i></a>
+						</div>
+
+						<div class="ms-auto dropdown">
+						  <a class="dropdown-toggle" href="#" role="button" >
+						    Gouvernance
+						  </a>
+
+						  <ul class="dropdown-content dropdown-menu-light p-0">
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/word-from-director/">Mot du directeur</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/history/">Historique</a></li>
+							<li><a class="dropdown-item" href="https://ifri-uac.bj/administration/">Administration</a></li>
+							
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/distinction/">Distinction</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/community-service/">Service à la communauté</a></li>
+							<li><a class="dropdown-item" href="https://ifri-uac.bj/acte_academiques/">Actes académiques</a></li>
+						  </ul>
+						</div>
+
+						<div class="ms-auto dropdown">
+						  <a class="dropdown-toggle" href="#" role="button" >
+						    Formation
+						  </a>
+
+						  <ul class="dropdown-content dropdown-menu-light p-0">
+						  <li><a class="dropdown-item" href="https://ifri-uac.bj/admission/">Admission</a></li>
+						  <li><a class="dropdown-item" href="https://ifri-uac.bj/pedagogy/">Pédagogie</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/f_licence/">Licence</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/f_master/">Master</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/formations/formation-continue/">Formation continue</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/f_doctorat/">Doctorat</a></li>
+						  </ul>
+						</div>
+
+						<div class="ms-auto dropdown">
+						  <a class="dropdown-toggle" href="#" role="button" >
+						    Recherche
+						  </a>
+
+						  <ul class="dropdown-content dropdown-menu-light p-0">
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/memorie/">Memoire</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/students-works/">Travaux des étudiants</a></li>
+						    <li><a class="dropdown-item" href="https://lrsia.ifri-uac.bj/" target="_blank">Laboratoire de recherche <i class="uil uil-external-link-alt"></i></a></li>
+						  </ul>
+						</div>
+
+						<div class="ms-auto dropdown">
+						  <a class="dropdown-toggle" href="#" role="button" >
+						    Vie estudiantine
+						  </a>
+
+						  <ul class="dropdown-content dropdown-menu-light p-0">
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/stage-alternance/">Stages et alternance</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/cultural-activities/">Activités culturelles</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/wicsi/">WICSI</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/alumni/">Alumni</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/gallery/">Galerie</a></li>
+						  </ul>
+						</div>
+
+						<div class="ms-auto">
+							<a href="https://ifri-uac.bj/cooperation/">Coopération</a>
+						</div>
+
+						<div class="ms-auto dropdown">
+						  <a class="dropdown-toggle" href="#" role="button" >
+						    Actualités
+						  </a>
+
+						  <ul class="dropdown-content dropdown-menu-light p-0">
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/activities/">Activités</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/events/">Evènements</a></li>
+						    <li><a class="dropdown-item" href="https://ifri-uac.bj/infonotes/">Notes d'informations</a></li>
+						  </ul>
+						</div>
+						<div class="ms-auto">
+							<a href="https://ifri-uac.bj/contact/">Contact</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+		<div id="dndnnfjjfnd" class="d-none d-md-block" style="height: 260px"></div>
+
+
+
+		<!-- Header Section -->
+<section class="w-full mt-5 relative">
+  <div class="swiper mySwiper">
+    <img src="https://ifri-uac.bj/assets/img/header4.png" class="w-full rounded-lg shadow-lg transform transition duration-500 hover:scale-105" alt="Header Image">
+
+    <div class="absolute bottom-50 left-1/2 transform -translate-x-1/2 z-10">
+      <a href="https://ifri-uac.bj/formations/" class="bg-[#0077D2] border-5 border-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 hover:shadow-lg hover:-translate-y-1 flex items-center">
+        Découvrez nos formations <i class="uil uil-arrow-right ml-2"></i>
+      </a>
+    </div>
+
+    <div class="swiper-wrapper -mt-5">
+              <div class="swiper-slide">
+          <div class="bg-[#0077D2] p-6 backdrop-blur-sm animate-fade-in">
+            <h3 class="text-white font-bold text-xl mb-2">Cérémonie de remise de diplôme de Licence et de Master</h3>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-300">14/02/2022</p>
+              <a href="https://ifri-uac.bj/event/bonjour" class="text-white hover:text-blue-300 transition-colors duration-300 flex items-center">
+                Lire plus <i class="uil uil-arrow-right ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      
+              <div class="swiper-slide">
+          <div class="bg-[#0077D2] p-6 backdrop-blur-sm animate-fade-in">
+            <h3 class="text-white font-bold text-xl mb-2">Master 2024-2025</h3>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-300">18/06/2024</p>
+              <a href="https://ifri-uac.bj/infonote/master-2024-2025" class="text-white hover:text-blue-300 transition-colors duration-300 flex items-center">
+                Lire plus <i class="uil uil-arrow-right ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+              <div class="swiper-slide">
+          <div class="bg-[#0077D2] p-6 backdrop-blur-sm animate-fade-in">
+            <h3 class="text-white font-bold text-xl mb-2">Licence 2024-2025</h3>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-300">18/06/2024</p>
+              <a href="https://ifri-uac.bj/infonote/licence-2024-2025" class="text-white hover:text-blue-300 transition-colors duration-300 flex items-center">
+                Lire plus <i class="uil uil-arrow-right ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      
+              <div class="swiper-slide">
+          <div class="bg-[#0077D2] p-6 backdrop-blur-sm animate-fade-in">
+            <h3 class="text-white font-bold text-xl mb-2">Benin Workshop on Artificial Intelligence (BWAI 2022)</h3>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-300">09/12/2022</p>
+              <a href="https://ifri-uac.bj/activity/bwai2022" class="text-white hover:text-blue-300 transition-colors duration-300 flex items-center">
+                Lire plus <i class="uil uil-arrow-right ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+              <div class="swiper-slide">
+          <div class="bg-[#0077D2] p-6 backdrop-blur-sm animate-fade-in">
+            <h3 class="text-white font-bold text-xl mb-2">Benin Workshop on Artificial Intelligence ( BWAI-21), la deuxième édition aura lieu du 20 au 24 décembre 2021 à l'Université d'Abomey-Calavi, Bénin.</h3>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-300">17/02/2022</p>
+              <a href="https://ifri-uac.bj/activity/bwai21" class="text-white hover:text-blue-300 transition-colors duration-300 flex items-center">
+                Lire plus <i class="uil uil-arrow-right ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+          </div>
+
+    <div class="swiper-pagination hidden"></div>
+  </div>
+</section>
+
+
+<section class="container-fluid threeBest mx-auto">
+	<div class="row mx-auto">
+		<div class="d-block d-md-none">
+			<div class="row">
+				<div class="col-md-12 threeBest_item">
+					<div class="row">
+						<div class="col-sm-3 text-center mx-auto my-auto">
+							<img src="https://ifri-uac.bj/assets/img/1.1.png" style=" margin-right: 25px;">
+						</div>
+						<div class="vstack col-sm-9 col-12 mx-auto">
+							<h5 class="text-center-col">Innovation</h5>
+							<p>
+								Les étudiants de l'IFRI sont formés avec le goût pour l'innovation et l'entreprenariat afin de développer des solutions pour résoudre des problèmes spécifiques de leur milieu de vie, et du monde en général.
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-12 threeBest_item">
+					<div class="row">
+						<div class="col-sm-3 text-center mx-auto my-auto">
+							<img src="https://ifri-uac.bj/assets/img/1.3.png" style=" margin-right: 25px;">
+						</div>
+						<div class="vstack col-sm-9  col-12 mx-auto">
+							<h5 class="text-center-col">Recherche</h5>
+							<p>
+								L'institut dispose d'un laboratoire de recherche en science informatique et application qui permet aux doctorants et aux enseignants de mener des travaux de recherches et d'innovations.
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-12 threeBest_item">
+					<div class="row">
+						<div class="col-sm-3 text-center mx-auto my-auto">
+							<img src="https://ifri-uac.bj/assets/img/1.2.png" style="margin-right: 25px;">
+						</div>
+						<div class="vstack col-sm-9">
+							<h5 class="text-center-col">Certification</h5>
+							<p>
+								Le programme de formation dans l'institut contient des cours de certifications dans divers domaines. Ainsi nos édutiants en L3 suivent les cours de certifications CCNA, CND, CEH, Mikrotik, Oracle
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="d-none d-md-block">
+			<div class="row">
+				<div class="col-lg-4 col-md-6 mx-auto px-3">
+					<div class="threeBest_item hover:bg-orange-100 text-center transition-transform duration-300 transform hover:scale-110">
+						<img src="https://ifri-uac.bj/assets/img/1.1.png" alt="Innovation" class="transition-transform duration-300">
+						<h5>Innovation</h5>
+						<p>
+							Les étudiants de l'IFRI sont formés avec le goût pour l'innovation et l'entreprenariat afin de développer des solutions pour résoudre des problèmes spécifiques de leur milieu de vie, et du monde en général.
+						</p>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 mx-auto px-3">
+					<div class="threeBest_item hover:bg-orange-100 text-center transition-transform duration-300 transform hover:scale-110">
+						<img src="https://ifri-uac.bj/assets/img/1.3.png" alt="Recherche" class="transition-transform duration-300">
+						<h5>Recherche</h5>
+						<p>
+							L'institut dispose d'un laboratoire de recherche en science informatique et application qui permet aux doctorants et aux enseignants de mener des travaux de recherches et d'innovations.
+						</p>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-6 mx-auto px-3">
+					<div class="threeBest_item hover:bg-orange-100 text-center transition-transform duration-300 transform hover:scale-110">
+						<img src="https://ifri-uac.bj/assets/img/1.2.png" alt="Certification" class="transition-transform duration-300">
+						<h5>Certification</h5>
+						<p>
+							Le programme de formation dans l'institut contient des cours de certifications dans divers domaines. Ainsi nos édutiants en L3 suivent les cours de certifications CCNA, CND, CEH, Mikrotik, Oracle
+						</p>
+					</div>
+				</div>
+			</div>
+				
+		</div>
+	</div>
+</section><br />
+
+<!-- Director's Word Section -->
+<section class="container mx-auto px-4 py-8 bg-gray-50 rounded-xl">
+  <div class="flex flex-col lg:flex-row items-center gap-12">
+    <div class="lg:w-1/2 animate-fade-in-left">
+      <h2 class="text-2xl font-bold text-gray-800 mb-4">Mot du directeur</h2>
+      <div class="w-1/3 h-1 bg-[#0077D2] rounded-full mb-6"></div>
+      <p class="text-gray-700 mb-6">
+        La vocation de l'Institut de Formation et de Recherche en Informatique (IFRI) de l'Université d'Abomey-Calavi est de former des apprenants capables de devenir des acteurs de solutions informatiques aux différents problèmes de société en s'appuyant sur les récents développements des Technologies de l'Information et de la Communication. Les performances des étudiants de l'IFRI font parler de l'Institut au plan national qu'international. Les multiples distinctions enregistrées au fil des années sont très illustratives. Championne en 2014 puis en 2016 au concours national de programmation, l'équipe de l'IFRI a occupé la deuxième place en 2015. Sur plus de cent (100) équipes sélectionnées de plusieurs pays de la sous-région participant au concours organisé par la société MAPCOM, l'équipe de l'IFRI a fini ...
+      </p>
+      <a href="https://ifri-uac.bj/word-from-director/" class="text-[#0077D2] hover:text-blue-800 font-medium transition-colors duration-300 inline-flex items-center">
+        Lire plus <i class="uil uil-arrow-right ml-1"></i>
+      </a>
+    </div>
+    
+    <div class="lg:w-1/2 relative group animate-fade-in-right">
+      <img src="https://ifri-uac.bj/assets/img/video_poster.png" alt="Video Poster" class="rounded-xl shadow-lg w-full max-h-96 object-cover transform transition duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 flex items-center justify-center">
+        <button @click="showVideo" data-bs-toggle="modal" data-bs-target="#staticBackdrop" class="bg-[#0077D2] bg-opacity-80 hover:bg-opacity-100 rounded-full w-16 h-16 flex items-center justify-center transition-all duration-300 transform group-hover:scale-110">
+          <i class="uil uil-play text-white text-2xl"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<br /><br />
+<!-- Statistics Section -->
+<section class="container mx-auto px-4 py-16 animate-fade-in bg-[#0077D2]">
+  <h2 class="text-2xl font-bold text-white text-center mb-12">NOS DERNIERES STATISTIQUES</h2>
+  
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-xl text-center transform transition duration-500 hover:scale-110 hover:bg-opacity-20 cursor-pointer" onclick="document.location.href='https://ifri-uac.bj/distinction/'; return false">
+      <i class="uil uil-trophy text-white text-4xl mb-3"></i>
+      <p class="text-white font-medium mb-1">Distinctions</p>
+      <p class="text-white text-3xl font-bold">9</p>
+    </div>
+    
+    <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-xl text-center transform transition duration-500 hover:scale-110 hover:bg-opacity-20 cursor-pointer" onclick="document.location.href='https://ifri-uac.bj/f_licence/'; return false">
+      <i class="uil uil-notebooks text-white text-4xl mb-3"></i>
+      <p class="text-white font-medium mb-1">Filières en Licence</p>
+      <p class="text-white text-3xl font-bold">6</p>
+    </div>
+    
+    <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-xl text-center transform transition duration-500 hover:scale-110 hover:bg-opacity-20 cursor-pointer" onclick="document.location.href='https://ifri-uac.bj/f_master/'; return false">
+      <i class="uil uil-notebooks text-white text-4xl mb-3"></i>
+      <p class="text-white font-medium mb-1">Filières en Master</p>
+      <p class="text-white text-3xl font-bold">3</p>
+    </div>
+    
+    <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-xl text-center transform transition duration-500 hover:scale-110 hover:bg-opacity-20 cursor-pointer" onclick="document.location.href='https://ifri-uac.bj/f_doctorat/'; return false">
+      <i class="uil uil-notebooks text-white text-4xl mb-3"></i>
+      <p class="text-white font-medium mb-1">Filières en Doctorat</p>
+      <p class="text-white text-3xl font-bold">0</p>
+    </div>
+    
+    <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-xl text-center transform transition duration-500 hover:scale-110 hover:bg-opacity-20 cursor-pointer" onclick="document.location.href='https://ifri-uac.bj/formations/'; return false">
+      <i class="uil uil-graduation-cap text-white text-4xl mb-3"></i>
+      <p class="text-white font-medium mb-1">Formations</p>
+      <p class="text-white text-3xl font-bold">9</p>
+    </div>
+    
+          <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-xl text-center transform transition duration-500 hover:scale-110 hover:bg-opacity-20 cursor-pointer" onclick="document.location.href='https://ifri-uac.bj/alumni/'; return false">
+        <i class="uil uil-users-alt text-white text-4xl mb-3"></i>
+        <p class="text-white font-medium mb-1">Etudiants</p>
+        <p class="text-white text-3xl font-bold">1217</p>
+      </div>
+          <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-xl text-center transform transition duration-500 hover:scale-110 hover:bg-opacity-20 cursor-pointer" onclick="document.location.href='https://ifri-uac.bj/alumni/'; return false">
+        <i class="uil uil-users-alt text-white text-4xl mb-3"></i>
+        <p class="text-white font-medium mb-1">Admis</p>
+        <p class="text-white text-3xl font-bold">1191</p>
+      </div>
+      </div><br /><br />
+<section class="bg-orange-500 py-4 px-4 animate-fade-in">
+  <div class="container mx-auto">
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center mb-6 md:mb-0">
+        <div class="w-2 h-12 bg-gray-50 mr-4"></div>
+        <h2 class="text-2xl font-bold text-white">Admission</h2>
+      </div>
+      <a href="https://ifri-uac.bj/admission/" class="bg-white text-orange-500 hover:bg-gray-100 px-6 py-3 rounded-full font-medium transition-all duration-300 hover:shadow-lg hover:-translate-y-1 flex items-center">
+        Lire toute l'information <i class="uil uil-arrow-right ml-2"></i>
+      </a>
+    </div>
+  </div>
+</section>
+</section>
+
+<section class="container-fluid">
+		<div class="row patner">
+			<h3 class="text-center section__title1">NOS PARTENAIRES</h3>
+			<br><br>
+			<table class="table table-bordered text-center">
+				<thead class="table-dark text-lg">
+					<tr>
+						<th style="padding: 20px;">Logo</th>
+						<th style="width: 30%; padding: 20px;">Nom partenaire</th>
+						<th style="padding: 20px;">Situation géographique</th>
+						<th style="padding: 20px;">Domaine d'activité</th>
+					</tr>
+				</thead>
+				<tbody>
+											<tr>
+							<td>
+								<img src="https://api.ifri-uac.bj/storage/images/patnerimages/62bdd1ee65736.png" alt="Université Catholique de Louvain" class="img-fluid" style="max-width: 100px; height: auto;">
+							</td>
+							<td>
+								<a href="https://uclouvain.be" target="_blank" class="fw-bold">
+									Université Catholique de Louvain								</a>
+							</td>
+							<td>Belgique, avec des campus à Louvain-la-Neuve, Bruxelles Woluwe, Mons, Tournai, Charleroi et Bruxelles Saint-Gilles</td>
+							<td>Enseignement supérieur et recherche</td>
+						</tr>
+											<tr>
+							<td>
+								<img src="https://api.ifri-uac.bj/storage/images/patnerimages/62bdd1d73340e.png" alt="ENEAM" class="img-fluid" style="max-width: 100px; height: auto;">
+							</td>
+							<td>
+								<a href="http://eneam.uac.bj" target="_blank" class="fw-bold">
+									ENEAM								</a>
+							</td>
+							<td>UAC, Abomey-Calavi, Bénin</td>
+							<td>Formation en économie appliquée, gestion et management</td>
+						</tr>
+											<tr>
+							<td>
+								<img src="https://api.ifri-uac.bj/storage/images/patnerimages/62bdd1c8935a7.png" alt="EPAC" class="img-fluid" style="max-width: 100px; height: auto;">
+							</td>
+							<td>
+								<a href="https://epac.uac.bj" target="_blank" class="fw-bold">
+									EPAC								</a>
+							</td>
+							<td>UAC, Abomey-Calavi, Bénin</td>
+							<td>Formation en ingénierie et technologies appliquées</td>
+						</tr>
+											<tr>
+							<td>
+								<img src="https://api.ifri-uac.bj/storage/images/patnerimages/62bdd1bbadaa8.png" alt="IMSP" class="img-fluid" style="max-width: 100px; height: auto;">
+							</td>
+							<td>
+								<a href="http://www.imsp-uac.org" target="_blank" class="fw-bold">
+									IMSP								</a>
+							</td>
+							<td>Dangbo, Bénin</td>
+							<td>Recherche et formation en mathématiques et sciences physiques</td>
+						</tr>
+											<tr>
+							<td>
+								<img src="https://api.ifri-uac.bj/storage/images/patnerimages/62bdd1aa92343.png" alt="Danktic Consulting" class="img-fluid" style="max-width: 100px; height: auto;">
+							</td>
+							<td>
+								<a href="https://danktic-consulting.com/index.html" target="_blank" class="fw-bold">
+									Danktic Consulting								</a>
+							</td>
+							<td>Cotonou, Bénin</td>
+							<td>Conseil en technologies de l'information et communication</td>
+						</tr>
+											<tr>
+							<td>
+								<img src="https://api.ifri-uac.bj/storage/images/patnerimages/62bdd19e85eee.png" alt="OPENSI" class="img-fluid" style="max-width: 100px; height: auto;">
+							</td>
+							<td>
+								<a href="http://opensi.co" target="_blank" class="fw-bold">
+									OPENSI								</a>
+							</td>
+							<td>Cotonou, Bénin</td>
+							<td>Solutions informatiques et services numériques</td>
+						</tr>
+									</tbody>
+			</table>
+
+			<div class="text-center mt-4">				
+					<a href="https://ifri-uac.bj/cooperation/" class="text-decoration-none text-primary-">Tout voir <i class="uil uil-arrow-right"></i></a>
+			</div>
+		</div>
+	</section><br><br>
+
+
+	<section class="container-fluid">
+		<h3 class="text-center section__title1 mb-4">Nos étudiants témoignent</h3>
+		<div class="swiper">
+			<div class="swiper-wrapper testimony_mb">
+
+				<div class="swiper-slide testimony__item">
+					<div class="testimony__item_sub">
+						<p>“Je me suis inscrite en licence professionnelle de Sécurité Informatique à IFRI car ici on a accès à une formation de qualité et une bonne ambiance de travail. Je pense qu'en suivant la formation offerte dans cet institut, je pourrai réaliser beaucoup d'exploits.”</p>
+						<img src="https://ifri-uac.bj/assets/img/codjia_deborah.jpeg" class="rounded-circle">
+						<h4>CODJIA DÉBORA FIFAMÈ</h4>
+						<p>Etudiante en Sécurité Informatique</p>
+					</div>
+				</div>
+
+				<div class="swiper-slide testimony__item">
+					<div class="testimony__item_sub">
+						<p>“IFRI est la meilleure école informatique du Bénin, par excellence. Elle nous offre une formation hyper rigoureuse, avec beaucoup de pression mais on apprend beaucoup de choses. <br>”</p>
+						<img src="https://ifri-uac.bj/assets/img/pierre-eric.jpg" class="rounded-circle">
+						<h4>OROU BADE Aïchatou</h4>
+						<p>Étudiante en fin de formation en internet et multimédia.</p>
+					</div>
+				</div>
+
+				<div class="swiper-slide testimony__item">
+					<div class="testimony__item_sub">
+						<p>“M&#039;inscrire en licence professionnelle de Sécurité informatique à IFRI a été le bon choix pour moi pour plusieurs raisons. La principale est que j&#039;ai suivi un programme académique rigoureux qui me mettait au défi chaque jour afin que je me perfectionne.”</p>
+						<img src="https://ifri-uac.bj/assets/img/hospice_michoagan.jpeg" class="rounded-circle">
+						<h4>MICHOAGAN Hospice</h4>
+						<p>Technicien en Sécurité Informatique</p>
+					</div>
+				</div>
+
+			</div>
+			<!-- Add Pagination -->
+			<div class="swiper-pagination"></div>
+		</div>
+	</section>
+
+  
+	<section>
+  <h3 class="text-center section__title1 mb-4">Catalogue des formations</h3>
+  <img src="https://ifri-uac.bj/assets/img/footer3.png" class="w-full" alt="Header Image">
+  </section>
+
+<!-- Video Modal -->
+<div class="modal fade fixed top-0 left-0 hidden w-full h-full outline-none overflow-x-hidden overflow-y-auto" id="staticBackdrop" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered relative w-auto pointer-events-none">
+    <div class="modal-content border-none shadow-lg relative flex flex-col w-full pointer-events-auto bg-gray-900 bg-clip-padding rounded-md outline-none text-current">
+      <div class="modal-header flex flex-shrink-0 items-center justify-between p-4 border-b border-gray-700 rounded-t-md">
+        <button type="button" class="btn-close box-content w-6 h-6 p-1 text-white" data-bs-dismiss="modal" aria-label="Close" @click="hideVideo">
+          <i class="uil uil-times text-2xl"></i>
+        </button>
+      </div>
+      <div class="modal-body relative p-0">
+        <div class="aspect-w-16 aspect-h-9">
+          <iframe id="video_presentation" class="w-full h-96" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><br><br>
+
+<!-- Custom Animations -->
+<style>
+  .animate-fade-in {
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  .animate-fade-in-left {
+    animation: fadeInLeft 1s ease-in-out;
+  }
+  
+  .animate-fade-in-right {
+    animation: fadeInRight 1s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes fadeInLeft {
+    from { 
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+    to { 
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  @keyframes fadeInRight {
+    from { 
+      opacity: 0;
+      transform: translateX(20px);
+    }
+    to { 
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+</style>
+
+<!-- Initialize Swipers -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Main swiper
+    new Swiper('.mySwiper', {
+      loop: true,
+      autoplay: {
+        delay: 5000,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+    });
+    
+    // Testimonials swiper
+    new Swiper('.testimonialSwiper', {
+      loop: true,
+      spaceBetween: 30,
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        640: {
+          slidesPerView: 1,
+        },
+        768: {
+          slidesPerView: 2,
+        },
+        1024: {
+          slidesPerView: 3,
+        },
+      }
+    });
+  });
+</script> 
+
+		<button onclick="topFunction()" id="myBtn"><i class="uil uil-angle-up"></i></button>
+
+		<footer class="container-fluid">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-3 col-6 mt-4">
+						<dl>
+							<dt>IFRI</dt>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/word-from-director/">Mot du directeur</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/history/">Historique</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/administration/">Administration</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/pedagogy/">Pédagogie</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/distinction/">Distinction</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/contact/">Contact</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/community-service/">Service à la communaté</a></dd>
+						</dl>
+					</div>
+					<div class="col-md-3 col-6 mt-4">
+						<dl>
+							<dt>En plus</dt>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/admission/">Admission</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/formations/">Formation</a></dd>
+							<dd class="mt-2"><a href="https://lrsia.ifri-uac.bj/" target="_blank">Laboratoire <i class="uil uil-external-link-alt"></i></a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/cooperation/">Coopération</a></dd> 
+							<dd class="mt-2"><a href="https://ifri-uac.bj/memorie/">Mémoire</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/students-works/">Travaux etudiants</a></dd>
+						</dl>
+					</div>
+					<div class="col-md-3 col-6 mt-4">
+						<dl>
+							<dt>Vie estudiantine</dt>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/stage-alternance/">Stage et alternance</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/wicsi/">WICSI</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/cultural-activities/">Activités culturelles</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/alumni/">Alumni</a></dd>
+							<dd class="mt-2"><a href="https://ifri-uac.bj/gallery/">Galerie</a></dd>
+						</dl>
+					</div>
+					<div class="col-md-3 col-6 mt-4">
+						<dl>
+							<dt>Suivez-nous</dt>
+							<dd class="mt-2"><a href="https://web.facebook.com/Uac.Ifri/" target="_blank"><i class="uil uil-facebook icon__social icon__facebook"></i> Facebook</a></dd>
+							<dd class="mt-2"><a href="https://www.instagram.com/ifri.uac/" target="_blank"><i class="uil uil-instagram icon__social icon__facebook"></i> Instagram</a></dd>
+							<dd class="mt-2"><a href="https://www.youtube.com/channel/UCp53uoRrWOsAzXDy-iuakOw" target="_blank"><i class="uil uil-youtube icon__social icon__facebook"></i> Youtube</a></dd>
+							<dd class="mt-2"><a href="https://www.linkedin.com/company/ifri-uac/" target="_blank"><i class="uil uil-linkedin icon__social icon__facebook"></i> LinkedIn</a></dd>
+						</dl>
+					</div>
+				</div>
+				<div>
+					<p class="mb-0" id="copyright">Copyright IFRI-UAC 2025</p>
+				</div>
+			</div>
+		</footer>
+
+
+		<!--================= JS BOOTSTRAP ===============-->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+		<!--==================== SWIPER JS ====================-->
+		<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+
+		<!--==================== JS ====================-->
+		<script type="text/javascript" src="https://ifri-uac.bj/assets/js/script.js"></script>
+
+	</body>
+</html>
